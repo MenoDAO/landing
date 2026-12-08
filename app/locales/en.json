@@ -8,6 +8,7 @@
     "compliance": "Compliance",
     "getStarted": "Get Started"
   },
+  "whatsappBeta": {"cta": "Try MenoAI on WhatsApp", "description": "Open beta. Ask about membership or book a dental visit."},
   "hero": {
     "headline": "Affordable Dental Care, Powered by Community",
     "subheadline": "MenoDAO helps individuals and families access essential dental treatment by pooling contributions and ensuring transparent, accountable payments to trusted clinics.",
