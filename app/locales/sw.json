@@ -1,5 +1,7 @@
 {
   "nav": {
+    "menu": "Menyu",
+    "closeMenu": "Funga menyu",
     "about": "Kuhusu",
     "services": "Huduma",
     "howItWorks": "Jinsi Inavyofanya Kazi",
@@ -8,12 +10,13 @@
     "compliance": "Uzingatifu",
     "getStarted": "Anza Sasa"
   },
+  "whatsappBeta": {"cta": "Jaribu MenoAI kwenye WhatsApp", "description": "Toleo la majaribio liko wazi. Uliza kuhusu uanachama au panga miadi ya meno."},
   "hero": {
     "headline": "Huduma ya Meno Yenye Bei Nafuu, Inayosukumwa na Jamii",
     "subheadline": "MenoDAO inasaidia watu binafsi na familia kupata matibabu muhimu ya meno kwa kuchanganya michango na kuhakikisha malipo yenye uwazi na uwajibikaji kwa kliniki zinazoaminika.",
     "ctaText": "Changia Sasa",
     "ctaSecondary": "Pata Msaada wa Matibabu",
-    "servingBadge": "✓ TUNAHUDUMIA MOMBASA & KWALE",
+    "servingBadge": "Tunahudumia Mombasa na Kwale",
     "partneredClinics": "Tumeshirikiana na kliniki {{count}}+",
     "joinMembers": "Jiunge na wanachama 500+",
     "ctaSubtext": "Una maswali? Piga gumzo nasi WhatsApp",
