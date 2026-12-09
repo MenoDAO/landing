@@ -1,5 +1,7 @@
 {
   "nav": {
+    "menu": "Menu",
+    "closeMenu": "Close menu",
     "about": "About",
     "services": "Services",
     "howItWorks": "How It Works",
@@ -8,12 +10,13 @@
     "compliance": "Compliance",
     "getStarted": "Get Started"
   },
+  "whatsappBeta": {"cta": "Try MenoAI on WhatsApp", "description": "Open beta. Ask about membership or book a dental visit."},
   "hero": {
     "headline": "Affordable Dental Care, Powered by Community",
     "subheadline": "MenoDAO helps individuals and families access essential dental treatment by pooling contributions and ensuring transparent, accountable payments to trusted clinics.",
     "ctaText": "Contribute Now",
     "ctaSecondary": "Get Treatment Support",
-    "servingBadge": "✓ NOW SERVING MOMBASA & KWALE",
+    "servingBadge": "Serving Mombasa and Kwale",
     "partneredClinics": "Partnered with {{count}}+ clinics",
     "joinMembers": "Join 500+ members",
     "ctaSubtext": "Have questions? Chat with us on WhatsApp",
